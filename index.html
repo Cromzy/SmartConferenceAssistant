@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Smart Conference Assistant</h1>
+    <div class="toggle-wrapper">
+        <button class="toggle-search active">Search</button>
+        <h2>|</h2>
+        <button class="toggle-upload">Upload</button>
+    </div>
+
+    <div class="search-wrapper">
+        <div class="search-controls">
+            <input type="text" class="search-bar" placeholder="Search abstracts...">
+            <button class="search-btn">Search</button>
+        </div>
+
+        <div class="article-display">
+            <div class="article-controls">
+                <h2 class="article-display-title">Search Abstracts</h2>
+                <div class="article-btns">
+                    <button class="save-btn">Save</button>
+                    <button class="sort-btn">Sort</button>
+                    <button class="filter-btn">Filter</button>
+                </div>
+                <div class="article-check-boxes">
+                    <input type="checkbox" name="" id="">
+                    <input type="checkbox" name="" id="">
+                    <input type="checkbox" name="" id="">
+                </div>
+            </div>
+            <div class="data">
+                <div class="data-header">
+                    <h2 class="title">Title</h2>
+                    <h2 class="author">Author</h2>
+                </div>
+                <div class="abstract-data">
+                    <h2 class="temp-abstract-data">Response</h2>
+                    <h3 class="temp-abstract-data">Type a prompt on the left and click generate</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="upload-wrapper hidden">
+        <h2 class="upload-display-title">Upload Abstract</h2>
+        <div class="author-wrapper">
+            <label for="author-name">Author:</label>
+            <input type="text" id="author-name" placeholder="Enter author name...">
+        </div>
+
+        <div class="title-wrapper">
+            <label for="title-name">Title:</label>
+            <input type="text" id="title-name" placeholder="Enter title...">
+        </div>
+
+        <div class="abstract-wrapper">
+            <label for="abstract-file">Abstract:</label>
+            <input type="file" id="abstract-file" accept=".txt" hidden>
+            <label for="abstract-file" class="file-btn">Choose File...</label>
+            
+        </div>
+
+        <button class="submit-upload-btn">Submit</button>
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
